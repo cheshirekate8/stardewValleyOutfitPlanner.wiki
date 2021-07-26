@@ -34,17 +34,17 @@ Returns the information for a single user's outfit
 ```POST /api/user/:userId/outfits/```
 Save a user's outfit for the first time
 
-```PATCH /api/outfits/user/:userId/```
+```PATCH /api/user/:userId/outfits/```
 Edit a user's outfit
 
-```DELETE /api/outfits/user/:userId/```
+```DELETE /api/user/:userId/outfits/```
 Deletes a user's outfit
 
 ## Comments
 ```GET /api/comments/```
 Returns all comments
 
-```GET /api/comments/:commentID```
+```GET /api/comments/:commentId```
 Returns a single comment
 
 ```GET /api/comments/outfit/:outfitId/```
