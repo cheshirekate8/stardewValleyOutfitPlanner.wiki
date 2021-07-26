@@ -10,7 +10,7 @@ Stardew Valley Outfit Planner is... exactly that!
 
 ## 3. Outfit Planner
 
-* A logged in user can save an outfit to their account, which becomes their profile picture.
+* A logged in user can save an outfit to their account, [ -MAYBE- ] which becomes their profile picture.
 * Users can view outfits made by other users.
 * [ -MAYBE- ] A logged in user can download a .jpg or .png of their outfit (I would love some guidance on how I might go about implementing this!)
 
