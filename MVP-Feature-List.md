@@ -15,7 +15,7 @@ Stardew Valley Outfit Planner is... exactly that!
 * [ -MAYBE- ] A logged in user can download a .jpg or .png of their outfit (I would love some guidance on how I might go about implementing this!)
 
 
-## 3. Comments
+## 4. Comments
 * A logged in user can comment on another user's outfit.
 * A logged in user can edit their comment on another user's outfit.
 * A logged in user can delete their comment on another user's outfit.
