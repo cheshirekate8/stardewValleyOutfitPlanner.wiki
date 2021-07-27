@@ -1,5 +1,4 @@
-<img src="https://github.com/cheshirekate8/stardewValleyOutfitPlanner/blob/c39e9a3838ab4f71cadf895e4f89adeb99590c3d/drawSQL-export-2021-07-26_17_48.png">
-
+<img src="https://github.com/cheshirekate8/stardewValleyOutfitPlanner/blob/bc3e3da4dbcf0f677299bc7fbc254b743eecc03f/wikiDocAssets/drawSQL-export-2021-07-26_17_48.png">
 ***
 
 # Backend Routes
